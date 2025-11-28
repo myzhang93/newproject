@@ -151,11 +151,11 @@ export default function NewsDetailPage({ params }: { params: Promise<{ id: strin
                 {/* 右侧固定表单 */}
                 <aside className="w-80 flex-shrink-0">
                   <div className="sticky top-24">
-                    <div className="border border-gray-200 rounded-lg p-6 bg-white shadow-sm">
-                      <h3 className="text-xl font-bold text-gray-900 mb-4">Send Your Inquiry</h3>
-                      <form className="space-y-4">
+                    <div className="border border-gray-200 rounded-lg p-4 bg-white shadow-sm">
+                      <h3 className="text-lg font-bold text-gray-900 mb-3">Send Your Inquiry</h3>
+                      <form className="space-y-2.5">
                         <div>
-                          <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">
+                          <label htmlFor="name" className="block text-xs font-medium text-gray-700 mb-0.5">
                             Name <span className="text-red-500">*</span>
                           </label>
                           <input
@@ -163,12 +163,12 @@ export default function NewsDetailPage({ params }: { params: Promise<{ id: strin
                             id="name"
                             name="name"
                             required
-                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                            className="w-full px-2.5 py-1.5 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
                             placeholder="Your Name"
                           />
                         </div>
                         <div>
-                          <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
+                          <label htmlFor="email" className="block text-xs font-medium text-gray-700 mb-0.5">
                             Email <span className="text-red-500">*</span>
                           </label>
                           <input
@@ -176,50 +176,50 @@ export default function NewsDetailPage({ params }: { params: Promise<{ id: strin
                             id="email"
                             name="email"
                             required
-                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                            className="w-full px-2.5 py-1.5 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
                             placeholder="your.email@example.com"
                           />
                         </div>
                         <div>
-                          <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">
+                          <label htmlFor="phone" className="block text-xs font-medium text-gray-700 mb-0.5">
                             Phone
                           </label>
                           <input
                             type="tel"
                             id="phone"
                             name="phone"
-                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                            className="w-full px-2.5 py-1.5 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
                             placeholder="Your Phone Number"
                           />
                         </div>
                         <div>
-                          <label htmlFor="company" className="block text-sm font-medium text-gray-700 mb-1">
+                          <label htmlFor="company" className="block text-xs font-medium text-gray-700 mb-0.5">
                             Company
                           </label>
                           <input
                             type="text"
                             id="company"
                             name="company"
-                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
+                            className="w-full px-2.5 py-1.5 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
                             placeholder="Your Company Name"
                           />
                         </div>
                         <div>
-                          <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">
+                          <label htmlFor="message" className="block text-xs font-medium text-gray-700 mb-0.5">
                             Message <span className="text-red-500">*</span>
                           </label>
                           <textarea
                             id="message"
                             name="message"
-                            rows={5}
+                            rows={3}
                             required
-                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent resize-none"
+                            className="w-full px-2.5 py-1.5 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent resize-none"
                             placeholder="Please describe your inquiry..."
                           />
                         </div>
                         <button
                           type="submit"
-                          className="w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-md font-semibold transition-colors"
+                          className="w-full bg-orange-500 hover:bg-orange-600 text-white py-2 rounded-md text-sm font-semibold transition-colors mt-2"
                         >
                           Submit Inquiry
                         </button>
